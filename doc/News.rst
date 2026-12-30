@@ -6,8 +6,14 @@ News
 See :gh:`pySystemRDLModel Release Pages <edaa-org/pySystemRDLModel/releases>` for detail release notes on every release.
 
 
-Version 0.4.0 (2026)
+Version 0.4.x (2026)
 ********************
+
+.. topic:: :gh:`v0.4.1 - unreleased <edaa-org/pySystemRDLModel/releases/v0.4.1>`
+
+   .. rubric:: Documentation
+
+   * The documentation is built with pyTooling.Sphinx 1.4 and its common style.
 
 .. topic:: :gh:`v0.4.0 - 29.10.2026 <edaa-org/pySystemRDLModel/releases/v0.4.0>`
 
